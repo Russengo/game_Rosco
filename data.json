@@ -1,0 +1,164 @@
+{
+  "A": [
+    { "tipo": "empieza", "q": "Insecto que produce miel y vive en colmenas", "a": "abeja" },
+    { "tipo": "empieza", "q": "Persona que viaja al espacio exterior", "a": "astronauta" },
+    { "tipo": "contiene", "q": "Instrumento musical de viento con teclas negras y blancas", "a": "piano" },
+    { "tipo": "contiene", "q": "Ciencia que estudia la estructura del cuerpo humano", "a": "anatomia" }
+  ],
+  "B": [
+    { "tipo": "empieza", "q": "Embarcación de gran tamaño destinada a la navegación", "a": "barco" },
+    { "tipo": "empieza", "q": "Ave nocturna de ojos grandes y redondos", "a": "buho" },
+    { "tipo": "contiene", "q": "Objeto que se usa para barrer el suelo", "a": "escoba" },
+    { "tipo": "contiene", "q": "Perteneciente o relativo a la antigua ciudad de Bizancio o a su imperio", "a": "Bizantino" }
+  ],
+  "C": [
+    { "tipo": "empieza", "q": "País ubicado al norte del continente Americano", "a": "canada" },
+    { "tipo": "empieza", "q": "Órgano muscular que bombea sangre", "a": "corazon" },
+    { "tipo": "contiene", "q": "Prenda de vestir que cubre el pie", "a": "calcetin" },
+    { "tipo": "contiene", "q": "Contratiempo, daño o accidente imprevisto que retrasa un plan", "a": "percance" }
+  ],
+  "D": [
+    { "tipo": "empieza", "q": "Parte de la mano que tiene uña", "a": "dedo" },
+    { "tipo": "empieza", "q": "Cubo con puntos usado en juegos de azar", "a": "dado" },
+    { "tipo": "contiene", "q": "Lugar seco con mucha arena y poca agua", "a": "desierto" },
+    { "tipo": "contiene", "q": "Conjunto de conocimientos sobre una ciencia o arte", "a": "doctrina" }
+  ],
+  "E": [
+    { "tipo": "empieza", "q": "Animal terrestre más grande con trompa", "a": "elefante" },
+    { "tipo": "empieza", "q": "Aparato que sirve para subir y bajar de pisos sin usar escaleras", "a": "ascensor" },
+    { "tipo": "contiene", "q": "Sentimiento de alegría intensa", "a": "felicidad" },
+    { "tipo": "contiene", "q": "organismo que posee órganos reproductivos funcionales de ambos sexos", "a": "hermafrodita" }
+  ],
+  "F": [
+    { "tipo": "empieza", "q": "Fruta roja con pequeñas semillas por fuera", "a": "frutilla" },
+    { "tipo": "empieza", "q": "Luz que emiten los autos para ver de noche", "a": "faro" },
+    { "tipo": "contiene", "q": "Persona que tiene mucha gracia y hace reír", "a": "chistoso" },
+    { "tipo": "contiene", "q": "Prenda de vestir para abrigar el cuello.", "a": "bufanda" }
+  ],
+  "G": [
+    { "tipo": "empieza", "q": "Animal de cuello muy largo y manchas naranjas", "a": "jirafa" },
+    { "tipo": "empieza", "q": "Líquido que se le pone a los autos para que funcionen", "a": "nafta" },
+    { "tipo": "contiene", "q": "Deleitase o complacerse mucho con algo, a veces con malicia", "a": "regodearse" },
+    { "tipo": "contiene", "q": "Criatura deforme o algo muy mal hecho", "a": "engendro" }
+  ],
+  "H": [
+    { "tipo": "empieza", "q": "sección especializada en recopilar, conservar, organizar y clasificar publicaciones periódicas", "a": "hemeroteca" },
+    { "tipo": "empieza", "q": "Agua en estado sólido por el frío", "a": "hielo" },
+    { "tipo": "empieza", "q": "Vehículo aereo con hélices", "a": "helicoptero" },
+    { "tipo": "empieza", "q": "Secuencia de dos vocales que se pronuncian en sílabas distintas.", "a": "hiato" }
+  ],
+  "I": [
+    { "tipo": "empieza", "q": "Porción de tierra rodeada de agua por todas partes", "a": "isla" },
+    { "tipo": "empieza", "q": "País europeo con forma de bota", "a": "italia" },
+    { "tipo": "contiene", "q": "Lugar donde se guardan libros para prestar", "a": "biblioteca" },
+    { "tipo": "contiene", "q": "Estado en el que se encuentra un cuerpo cuando las fuerzas que actúan sobre él se compensan", "a": "equilibrio" }
+  ],
+  "J": [
+    { "tipo": "empieza", "q": "Producto para lavarse las manos y el cuerpo", "a": "jabon" },
+    { "tipo": "empieza", "q": "Persona que juega en un equipo o deporte", "a": "jugador" },
+    { "tipo": "contiene", "q": "Animal que es el rey de la selva", "a": "leon" },
+    { "tipo": "contiene", "q": "Ilusión óptica debida a la reflexión de la luz, típica de los desiertos.", "a": "espejismo" }
+  ],
+  "K": [
+    { "tipo": "empieza", "q": "Fruta de cáscara marrón con pelos y centro verde", "a": "kiwi" },
+    { "tipo": "empieza", "q": "Unidad de medida que equivale a mil gramos", "a": "kilo" },
+    { "tipo": "contiene", "q": "aderezo a base de tomates", "a": "ketchup" },
+    { "tipo": "contiene", "q": "Nombre dado a los antiguos guerreros y navegantes de Escandinavia", "a": "vikingos" }
+  ],
+  "L": [
+    { "tipo": "empieza", "q": "Satelite natural de la Tierra", "a": "luna" },
+    { "tipo": "empieza", "q": "Líquido blanco que producen las vacas", "a": "leche" },
+    { "tipo": "empieza", "q": "Fruta cítrica amarilla y muy ácida", "a": "limon" },
+    { "tipo": "contiene", "q": "Engaño, mentira o admitir algo falso", "a": "falacia" }
+  ],
+  "M": [
+    { "tipo": "empieza", "q": "Enseñanza que se deduce de una fábula", "a": "moraleja" },
+    { "tipo": "empieza", "q": "Planeta rojo", "a": "marte" },
+    { "tipo": "contiene", "q": "Abominable o despreciable", "a": "ominoso" },
+    { "tipo": "contiene", "q": "Aquello que dura por muy poco tiempo o es pasajero", "a": "efimero" }
+  ],
+  "N": [
+    { "tipo": "empieza", "q": "Masa de vapor de agua blanca o gris en el cielo", "a": "nube" },
+    { "tipo": "empieza", "q": "Persona que siente una admiración excesiva por sí misma", "a": "narcisista" },
+    { "tipo": "contiene", "q": "Dicho o cosa que tiene un significado oculto o difícil de comprender.", "a": "enigma" },
+    { "tipo": "contiene", "q": "Que conserva sus características propias o naturales", "a": "genuino" }
+  ],
+  "Ñ": [
+    { "tipo": "empieza", "q": "Ave similar al avestruz típica de Sudamérica", "a": "ñandu" },
+    { "tipo": "contiene", "q": "soso, tímido o cursi", "a": "ñoño" },
+    { "tipo": "contiene", "q": "diminuto mamífero similar a un ratón con hocico puntiagudo, ojos pequeños y cola corta", "a": "musaraña" },
+    { "tipo": "contiene", "q": "Gran cantidad de hilos o cosas enredadas", "a": "maraña" }
+  ],
+  "O": [
+    { "tipo": "empieza", "q": "Órgano del sentido de la vista", "a": "ojo" },
+    { "tipo": "empieza", "q": "Animal marino con ocho tentáculos", "a": "pulpo" },
+    { "tipo": "contiene", "q": "Que lleva una vida libre y poco organizada, normalmente ligada al arte", "a": "bohemio" },
+    { "tipo": "contiene", "q": "Persona que afirma que lo divino es inaccesible al entendimiento humano", "a": "agnostico" }
+  ],
+  "P": [
+    { "tipo": "empieza", "q": "Diferir o aplazar tareas u obligaciones de forma habitual.", "a": "procastinar" },
+    { "tipo": "empieza", "q": "Lugar donde se sientan los alumnos en clase", "a": "pupitre" },
+    { "tipo": "contiene", "q": "Dañar, destrozar, deteriorar, romper", "a": "estropear" },
+    { "tipo": "contiene", "q": "Contrario de encender", "a": "apagar" }
+  ],
+  "Q": [
+    { "tipo": "empieza", "q": "Alimento sólido que se saca de la leche", "a": "queso" },
+    { "tipo": "empieza", "q": "número mínimo de integrantes necesarios en una asamblea", "a": "Quorum" },
+    { "tipo": "contiene", "q": "Grupo de personas que acompaña a alguien importante", "a": "sequito" },
+    { "tipo": "contiene", "q": "Ecosistema terrestre predominado por árboles y arbustos", "a": "bosque" }
+  ],
+  "R": [
+    { "tipo": "empieza", "q": "Animal pequeño que come queso y huye del gato", "a": "raton" },
+    { "tipo": "empieza", "q": "Color de las frutillas y el tomate", "a": "rojo" },
+    { "tipo": "contiene", "q": "Aparato que indica el horario", "a": "reloj" },
+    { "tipo": "contiene", "q": "Antonimo a debil", "a": "desierto" }
+  ],
+  "S": [
+    { "tipo": "empieza", "q": "Estrella central de nuestro sistema", "a": "sol" },
+    { "tipo": "empieza", "q": "Condimento blanco que se le pone a la comida", "a": "sal" },
+    { "tipo": "contiene", "q": "Día de la semana que está después del viernes", "a": "sabado" },
+    { "tipo": "contiene", "q": " Perseguir, sin darle descanso, a una persona o a un animal.", "a": "acosar" }
+  ],
+  "T": [
+    { "tipo": "empieza", "q": "Animal con caparazón que camina muy lento", "a": "tortuga" },
+    { "tipo": "empieza", "q": "Que puede ser tocado", "a": "tangible" },
+    { "tipo": "contiene", "q": "Diminutivo de boludo", "a": "boludito" },
+    { "tipo": "contiene", "q": "Que no teme en los peligros.", "a": "intrepido" }
+  ],
+  "U": [
+    { "tipo": "empieza", "q": "Fruta pequeña y redonda que se usa para hacer vino", "a": "uva" },
+    { "tipo": "empieza", "q": "Algo que no tiene igual, que es solo uno", "a": "unico" },
+    { "tipo": "contiene", "q": "Planeta más grande del sistema solar", "a": "jupiter" },
+    { "tipo": "contiene", "q": "Que es muy triste, sombrío o que recuerda a la muerte", "a": "lugubre" }
+  ],
+  "V": [
+    { "tipo": "empieza", "q": "Estación con altas temperaturas", "a": "verano" },
+    { "tipo": "empieza", "q": " Que parece verdadero o que tiene apariencia de poder serlo", "a": "verosimil" },
+    { "tipo": "contiene", "q": "Describe a alguien con poca edad o que aún no ha completado su desarrollo físico", "a": "joven" },
+    { "tipo": "contiene", "q": "Acción de vivir en compañía de otras personas", "a": "convivencia" }
+  ],
+  "W": [
+    { "tipo": "empieza", "q": "Red inalámbrica para conectarse a internet", "a": "wifi" },
+    { "tipo": "empieza", "q": "Deporte que se juega con una pelota en una pileta", "a": "waterpolo" },
+    { "tipo": "contiene", "q": "Celebración del 31 de octubre", "a": "halloween" },
+    { "tipo": "contiene", "q": "Espectáculo o exhibición que se ofrece al público", "a": "Show" }
+  ],
+  "X": [
+    { "tipo": "empieza", "q": "Instrumento musical de láminas de madera o metal", "a": "xilofono" },
+    { "tipo": "contiene", "q": "Prueba escrita para evaluar lo aprendido", "a": "examen" },
+    { "tipo": "contiene", "q": "Gas necesario para respirar", "a": "oxigeno" },
+    { "tipo": "contiene", "q": "Práctica, en oposición a la teoría o especulación", "a": "praxis" }
+  ],
+  "Y": [
+    { "tipo": "empieza", "q": "Parte central y amarilla del huevo", "a": "yema" },
+    { "tipo": "empieza", "q": "Barco de lujo privado", "a": "yate" },
+    { "tipo": "contiene", "q": "Día que fue antes de hoy", "a": "ayer" },
+    { "tipo": "contiene", "q": "Que está situado en la proximidad o junto a otra cosa", "a": "adyacente" }
+  ],
+  "Z": [
+    { "tipo": "empieza", "q": "Animal que tira un olor muy feo si se asusta", "a": "zorrillo" },
+    { "tipo": "empieza", "q": "Calzado formal", "a": "zapato" },
+    { "tipo": "contiene", "q": "Piedra preciosa. Popularmente relacionada a la sabiduria, lealtad y protección", "a": "zafiro" },
+    { "tipo": "contiene", "q": "es la emisión de ondas electromagnéticas formadas por fotones", "a": "luz" }
+  ]
+}

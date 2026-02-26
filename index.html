@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rosco Pasapalabra Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="game-container">
+        <h1>ROSCO <span>CULTURA</span></h1>
+
+        <div class="layout">
+            <div class="left-side">
+                <div id="rosco"></div>
+            </div>
+
+            <div class="right-side">
+                <div id="setup-panel" class="panel">
+                    <h2>¿Cómo jugar?</h2>
+                    <ul class="instructions">
+                        <li>✅ <strong>Normalización:</strong> No importa si usás tildes o mayúsculas.</li>
+                        <li>🔄 <strong>Pasapalabra:</strong> Saltá la letra para el final.</li>
+                        <li>🎤 <strong>Micrófono:</strong> Podés dictar tu respuesta o decir "Pasapalabra".</li>
+                        <li>⏱️ <strong>Tiempo:</strong> Tenés 120 segundos para completar el rosco.</li>
+                    </ul>
+                    <button id="start-btn">¡EMPEZAR DESAFÍO!</button>
+                    <div id="ranking-container"></div>
+                </div>
+
+                <div id="game-panel" class="panel hidden">
+                    <div class="stats">
+                        <div class="stat-box">TIEMPO: <span id="time">120s</span></div>
+                    </div>
+                    <div class="question-area">
+                        <h3 id="letter-indicator">-</h3>
+                        <p id="question">Cargando...</p>
+                        
+                        <div class="input-group">
+                            <input type="text" id="answer" autocomplete="off" placeholder="Escribí o hablá...">
+                            <button id="mic-btn" title="Usar Micrófono">🎤</button>
+                        </div>
+
+                        <div class="actions">
+                            <button id="skip-btn" class="secondary">PASAPALABRA</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="results" class="panel hidden"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
